@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #000;
+    font-family: 'Press Start 2P', 'Courier New', monospace;
+}
+
+.game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.header {
+    width: 100%;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: white;
+}
+
+.high-score {
+    color: white;
+}
+
+.current-score {
+    color: white;
+}
+
+.lives {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.life {
+    width: 20px;
+    height: 20px;
+    background-color: yellow;
+    border-radius: 50%;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 65%, 0 100%);
+}
+
+#gameCanvas {
+    border: 2px solid #00f;
+    background-color: #000;
+}
+
+.ready-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: yellow;
+    font-size: 24px;
+    display: none;
+}
